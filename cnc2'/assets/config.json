@@ -1,0 +1,16 @@
+{
+  "cnc": {
+    "license": "xdxd123",
+    "port": "2222",
+    "api_port": "8080",
+    "attacks_enabled": true,
+    "global_cooldown": 5,
+    "global_slots": 5
+  },
+  "mysql": {
+    "db_user": "root",
+    "db_pass": "",
+    "db_host": "localhost",
+    "db_name": "xdlol"
+  }
+}

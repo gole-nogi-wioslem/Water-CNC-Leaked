@@ -1,0 +1,5 @@
+$env:GOOS="linux"; $env:GOARCH="amd64"; garble -literals build -o output ./
+here is how to build
+run cmd in this folder,
+type powershell
+paste this from up
